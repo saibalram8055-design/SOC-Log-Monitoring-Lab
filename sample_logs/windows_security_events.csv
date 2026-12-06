@@ -1,0 +1,9 @@
+timestamp,event_id,hostname,username,source_ip,event_type,outcome
+2026-12-01T09:00:12Z,4624,LAB-WIN10,analyst,192.0.2.10,Logon,Success
+2026-12-01T09:04:03Z,4625,LAB-WIN10,administrator,198.51.100.23,Logon,Failure
+2026-12-01T09:04:18Z,4625,LAB-WIN10,administrator,198.51.100.23,Logon,Failure
+2026-12-01T09:04:31Z,4625,LAB-WIN10,administrator,198.51.100.23,Logon,Failure
+2026-12-01T09:05:02Z,4625,LAB-WIN10,administrator,198.51.100.23,Logon,Failure
+2026-12-01T09:06:44Z,4624,LAB-WIN10,administrator,198.51.100.23,Logon,Success
+2026-12-01T09:20:11Z,4720,LAB-WIN10,unknown,192.0.2.10,UserAccountCreated,Success
+2026-12-01T10:12:09Z,4625,LAB-WIN10,guest,203.0.113.44,Logon,Failure
